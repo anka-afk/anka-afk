@@ -16,10 +16,10 @@
 ## Recent writing
 
 <!-- RECENT_WRITING:START -->
+- [Emergent World Representations: Exploring a Sequence Model Trained on a Synthetic Task](https://ankaanka.org/papers/08-othello-gpt/) · *推断智能 #08*
 - [The Imperfective Paradox in Large Language Models](https://ankaanka.org/papers/07-imperfective-paradox/) · *推断智能 #07*
 - [Titans: Learning to Memorize at Test Time](https://ankaanka.org/papers/06-titans/) · *推断智能 #06*
 - [Nash Learning from Human Feedback](https://ankaanka.org/papers/05-nlhf/) · *推断智能 #05*
-- [DPO：从偏好数据到策略优化](https://ankaanka.org/papers/01-dpo/) · *推断智能 #01*
 <!-- RECENT_WRITING:END -->
 
 <sub>More paper derivations &amp; notes on <a href="https://ankaanka.org/papers/">ankaanka.org</a> · <a href="https://ankaanka.org/rss.xml">RSS</a></sub>
